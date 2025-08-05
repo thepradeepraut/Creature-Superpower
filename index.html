@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>100 Creature 100 Superpower - Interactive Book Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <span class="logo">‽</span>
+                <span class="brand-text">100 Creatures</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#hero" class="nav-link">Home</a></li>
+                <li><a href="#creatures" class="nav-link">Creatures</a></li>
+                <li><a href="#stats" class="nav-link">Statistics</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-background">
+            <div class="particles"></div>
+            <div class="gradient-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="title-line">100 CREATURE</span>
+                <span class="title-line">100 SUPERPOWER</span>
+            </h1>
+            <p class="hero-subtitle">
+                By <strong>Pradeep Raut</strong> | Published by <strong>Interrobang</strong>
+            </p>
+            <p class="hero-description">
+                Discover 100 incredible creatures from our planet, each possessing abilities that seem almost magical. From weather-predicting ants to electric eels generating their own lightning, these real animals demonstrate superpowers that surpass comic book heroes.
+            </p>
+            <div class="hero-buttons">
+                <button class="btn btn--primary hero-btn" onclick="scrollToSection('creatures')">
+                    Explore Creatures
+                </button>
+                <button class="btn btn--outline hero-btn" onclick="scrollToSection('about')">
+                    About Book
+                </button>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Creature Gallery Section -->
+    <section class="creatures-section" id="creatures">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Discover Amazing Creatures</h2>
+                <p class="section-subtitle">Explore all 100 creatures and their incredible superpowers</p>
+            </div>
+
+            <!-- Search and Filter Controls -->
+            <div class="controls">
+                <div class="search-container">
+                    <input type="text" id="search-input" class="search-input" placeholder="Search creatures...">
+                    <div class="search-icon">🔍</div>
+                </div>
+                <div class="filter-container">
+                    <button class="filter-btn active" data-filter="all">All (100)</button>
+                    <button class="filter-btn" data-filter="land">🏔️ Land (34)</button>
+                    <button class="filter-btn" data-filter="water">🌊 Water (33)</button>
+                    <button class="filter-btn" data-filter="air">🦅 Air (33)</button>
+                </div>
+            </div>
+
+            <!-- Creature Grid -->
+            <div class="creature-grid" id="creature-grid">
+                <!-- Creatures will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="stats-section" id="stats">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Book Statistics</h2>
+                <p class="section-subtitle">Fascinating facts about the creatures in this collection</p>
+            </div>
+            
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number" data-target="100">0</div>
+                    <div class="stat-label">Total Creatures</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="34">0</div>
+                    <div class="stat-label">Land Creatures</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="33">0</div>
+                    <div class="stat-label">Water Creatures</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="33">0</div>
+                    <div class="stat-label">Air Creatures</div>
+                </div>
+            </div>
+
+            <div class="superpower-categories">
+                <h3>Superpower Categories</h3>
+                <div class="category-grid">
+                    <div class="category-item">
+                        <div class="category-bar">
+                            <div class="category-fill" style="width: 0%" data-width="75%"></div>
+                        </div>
+                        <span>Defense & Attack (18)</span>
+                    </div>
+                    <div class="category-item">
+                        <div class="category-bar">
+                            <div class="category-fill" style="width: 0%" data-width="67%"></div>
+                        </div>
+                        <span>Survival Adaptations (16)</span>
+                    </div>
+                    <div class="category-item">
+                        <div class="category-bar">
+                            <div class="category-fill" style="width: 0%" data-width="63%"></div>
+                        </div>
+                        <span>Camouflage & Mimicry (15)</span>
+                    </div>
+                    <div class="category-item">
+                        <div class="category-bar">
+                            <div class="category-fill" style="width: 0%" data-width="50%"></div>
+                        </div>
+                        <span>Navigation & Sensing (12)</span>
+                    </div>
+                    <div class="category-item">
+                        <div class="category-bar">
+                            <div class="category-fill" style="width: 0%" data-width="46%"></div>
+                        </div>
+                        <span>Speed & Movement (11)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">About the Book</h2>
+                    <p class="about-description">
+                        "100 Creature 100 Superpower" is a fascinating exploration of the natural world's most incredible abilities. Author Pradeep Raut takes readers on a journey through the animal kingdom, revealing how creatures have evolved extraordinary powers that often exceed what we see in science fiction.
+                    </p>
+                    <p class="about-description">
+                        From the microscopic tardigrade that can survive in space to the massive whale that communicates across ocean basins, each creature profile combines scientific accuracy with engaging storytelling to inspire wonder about the natural world.
+                    </p>
+                    
+                    <div class="book-details">
+                        <div class="detail-item">
+                            <strong>Author:</strong> Pradeep Raut
+                        </div>
+                        <div class="detail-item">
+                            <strong>Publisher:</strong> Interrobang
+                        </div>
+                        <div class="detail-item">
+                            <strong>Creatures:</strong> 100 Detailed Profiles
+                        </div>
+                        <div class="detail-item">
+                            <strong>Habitats:</strong> Land, Water, and Air
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="book-cover">
+                        <div class="cover-content">
+                            <div class="cover-title">100 CREATURE<br>100 SUPERPOWER</div>
+                            <div class="cover-author">PRADEEP RAUT</div>
+                            <div class="cover-publisher">‽ INTERROBANG</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>100 Creature 100 Superpower</h3>
+                    <p>Exploring the incredible abilities of nature's most amazing creatures.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Book Information</h4>
+                    <p>Author: Pradeep Raut</p>
+                    <p>Publisher: Interrobang</p>
+                    <p>© 2025 All rights reserved</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Categories</h4>
+                    <p>Land Creatures (34)</p>
+                    <p>Water Creatures (33)</p>
+                    <p>Air Creatures (33)</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Creature Detail Modal -->
+    <div class="modal hidden" id="creature-modal">
+        <div class="modal-backdrop" onclick="closeModal()"></div>
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()">✕</button>
+            <div class="modal-body">
+                <div class="creature-image-container">
+                    <img class="creature-image" id="modal-image" src="" alt="">
+                    <div class="habitat-badge" id="modal-habitat"></div>
+                </div>
+                <div class="creature-info">
+                    <h2 class="creature-name" id="modal-name"></h2>
+                    <div class="superpower" id="modal-superpower"></div>
+                    <div class="creature-description" id="modal-description"></div>
+                    <div class="creature-facts">
+                        <h4>Amazing Facts:</h4>
+                        <ul id="modal-facts">
+                            <!-- Facts will be populated by JavaScript -->
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
